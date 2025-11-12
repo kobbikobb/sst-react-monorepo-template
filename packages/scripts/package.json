@@ -1,0 +1,19 @@
+{
+    "name": "@template/scripts",
+    "version": "0.0.0",
+    "type": "module",
+    "dependencies": {
+        "@template/core": "*",
+        "sst": "*"
+    },
+    "scripts": {
+        "shell": "sst shell tsx",
+        "typecheck": "tsc",
+        "test": "vitest run"
+    },
+    "devDependencies": {
+        "@types/node": "^22",
+        "tsx": "^4",
+        "vitest": "^2.1.9"
+    }
+}

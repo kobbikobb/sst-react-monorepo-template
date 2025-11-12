@@ -1,0 +1,21 @@
+{
+    "name": "@template/core",
+    "type": "module",
+    "version": "0.0.0",
+    "scripts": {
+        "test": "vitest run",
+        "typecheck": "tsc"
+    },
+    "exports": {
+        "./*": [
+            "./src/*/index.ts",
+            "./src/*.ts"
+        ]
+    },
+    "dependencies": {
+        "sst": "*"
+    },
+    "devDependencies": {
+        "vitest": "^2"
+    }
+}
